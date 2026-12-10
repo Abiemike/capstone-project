@@ -1,0 +1,12 @@
+2026-12-05 04:07:20,252 | INFO | storage: 10000 rows
+2026-12-05 04:07:20,288 | INFO | cleaning: 10000 -> 10000 rows (0 removed)
+2026-12-05 04:07:20,324 | INFO | enrichment: added age_group, purchase_category, year, month, quarter
+2026-12-05 04:07:20,351 | INFO | no missing values: PASS
+2026-12-05 04:07:20,351 | INFO | unique customerid: PASS
+2026-12-05 04:07:20,351 | INFO | no duplicate rows: PASS
+2026-12-05 04:07:20,351 | INFO | age within 18-100: PASS
+2026-12-05 04:07:20,351 | INFO | purchaseamount > 0 and <= 5000: PASS
+2026-12-05 04:07:20,351 | INFO | dates not in future: PASS
+2026-12-05 04:07:20,351 | INFO | row count == 10000: PASS
+2026-12-05 04:07:20,351 | INFO | validation: all 7 checks passed
+2026-12-05 04:07:20,394 | INFO | loading: 10000 rows in capstone.db.customers_final

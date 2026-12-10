@@ -1,0 +1,7 @@
+no missing values: PASS
+unique customerid: PASS
+no duplicate rows: PASS
+age within 18-100: PASS
+purchaseamount > 0 and <= 5000: PASS
+dates not in future: PASS
+row count == 10000: PASS

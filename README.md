@@ -5,7 +5,7 @@ Customer Analytics: End-to-End Data Engineering & Business Intelligence Pipeline
    The project implements a structured data processing pipeline using Python for data ingestion, cleaning, enrichment, and validation. Processed data is stored in Microsoft SQL Server and connected to Power BI to develop interactive dashboards for customer segmentation, revenue analysis, and geographical customer distribution.
    The primary objective is to demonstrate how raw business data can be transformed into reliable analytical datasets that support data-driven decision-making.
 2. Business Objectives
-   The project aims to:
+   The project aims to: 
    • Develop an automated and structured data processing pipeline.
    • Improve data quality through cleaning and validation.
    • Organize customer and transaction data for analytical purposes.

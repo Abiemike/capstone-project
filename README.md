@@ -175,6 +175,6 @@ Customer Analytics: End-to-End Data Engineering & Business Intelligence Pipeline
     Data Engineering | Business Intelligence | Python | SQL Server | Power BI
     This project represents a practical application of data engineering principles and business intelligence technologies to transform raw datasets into meaningful business insights.
 
----
+---   
 
 Keywords: Data Engineering, Python, Pandas, ETL Pipeline, Data Quality, SQL Server, Power BI, Business Intelligence, Customer Analytics, Data Visualization, DAX.
